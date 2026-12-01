@@ -51,6 +51,13 @@ nav.wrap{display:flex;align-items:center;justify-content:space-between;height:76
 .hero-top{display:flex;justify-content:flex-start;align-items:flex-start;gap:40px;margin-bottom:40px;}
 .hero-greeting{font-size:17px;color:var(--ink-soft);max-width:280px;}
 .hero-profile{font-size:19px;line-height:1.5;color:var(--ink-soft);max-width:640px;margin-top:20px;}
+.hero-location{font-family:'JetBrains Mono',monospace;font-size:13px;color:var(--ink-soft);margin-top:10px;}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px;}
+.hero-cta{display:inline-flex;align-items:center;padding:12px 24px;border-radius:30px;font-size:15px;font-weight:600;text-decoration:none;transition:background .2s var(--ease),color .2s var(--ease),transform .2s var(--ease);}
+.hero-cta.primary{background:var(--ink);color:var(--paper);}
+.hero-cta.primary:hover{background:var(--flare);color:var(--ink);transform:translateY(-2px);}
+.hero-cta.secondary{background:transparent;color:var(--ink);border:1.5px solid var(--ink);}
+.hero-cta.secondary:hover{background:var(--ink);color:var(--paper);transform:translateY(-2px);}
 .hero h1{font-family:'Fraunces',serif;font-weight:600;font-size:clamp(40px,7.2vw,92px);line-height:1.04;letter-spacing:-.01em;max-width:980px;}
 .hero h1 em{font-style:italic;font-weight:500;color:var(--ink-soft);}
 .hero h1 .mark{position:relative;white-space:nowrap;}
@@ -330,7 +337,7 @@ footer a:hover{color:var(--flare);}
 .project-desc{margin:0 0 24px;max-width:640px;font-size:17px;line-height:1.6;color:var(--ink-soft);}
 .project-block{margin-bottom:64px;}
 .project-block:last-child{margin-bottom:0;}
-.case-meta+.project-meta{margin-top:32px;}
+.case-meta+.project-meta,.case-meta+.case-intro{margin-top:32px;}
 
 /* 2b. Case overview / what-I-did / process+result — 3-part text block, same style throughout, reused across every project page */
 .case-text-standalone{max-width:640px;margin:0;padding:40px 0;}
