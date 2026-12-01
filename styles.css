@@ -50,6 +50,7 @@ nav.wrap{display:flex;align-items:center;justify-content:space-between;height:76
 .hero{padding:96px 0 80px;position:relative;}
 .hero-top{display:flex;justify-content:flex-start;align-items:flex-start;gap:40px;margin-bottom:40px;}
 .hero-greeting{font-size:17px;color:var(--ink-soft);max-width:280px;}
+.hero-profile{font-size:19px;line-height:1.5;color:var(--ink-soft);max-width:640px;margin-top:20px;}
 .hero h1{font-family:'Fraunces',serif;font-weight:600;font-size:clamp(40px,7.2vw,92px);line-height:1.04;letter-spacing:-.01em;max-width:980px;}
 .hero h1 em{font-style:italic;font-weight:500;color:var(--ink-soft);}
 .hero h1 .mark{position:relative;white-space:nowrap;}
@@ -62,6 +63,9 @@ nav.wrap{display:flex;align-items:center;justify-content:space-between;height:76
 .chip:nth-of-type(1){background:var(--sun);border-color:var(--sun);}
 .chip:nth-of-type(2){background:var(--peri);border-color:var(--peri);color:var(--paper);}
 .chip:nth-of-type(3){background:var(--flare);border-color:var(--flare);color:var(--ink);}
+.chip:nth-of-type(4){background:var(--sun);border-color:var(--sun);}
+.chip:nth-of-type(5){background:var(--peri);border-color:var(--peri);color:var(--paper);}
+.chip:nth-of-type(6){background:var(--flare);border-color:var(--flare);color:var(--ink);}
 .chip:hover{transform:translateY(-3px) rotate(-1deg);}
 .hero-bottom{display:flex;justify-content:flex-start;margin-top:18px;}
 .hero-bottom span{font-size:18px;color:var(--ink-soft);max-width:320px;text-align:left;}
@@ -215,12 +219,12 @@ section{padding:96px 0;}
 .timeline-row .yrs{font-family:'JetBrains Mono',monospace;color:var(--sun);font-size:12.5px;}
 .timeline-row .role{color:var(--paper);font-weight:600;}
 .timeline-row .org{color:rgba(250,250,250,.55);margin-top:2px;}
+.about-bio p.about-languages{font-size:15px;color:rgba(250,250,250,.55);}
 
 /* =============================================
    PHILOSOPHY — static cards, ordered by weight
    ============================================= */
-.phil-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--gap);}
-@media(max-width:900px){.phil-grid{grid-template-columns:repeat(2,1fr);}}
+.phil-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--gap);}
 @media(max-width:600px){.phil-grid{grid-template-columns:1fr;}}
 
 .phil-card{
@@ -394,10 +398,20 @@ footer a:hover{color:var(--flare);}
 .project-image-feature.ratio-16-9{aspect-ratio:16/9;}
 .project-newsletter{max-width:340px;margin:0 auto;border-radius:var(--radius);overflow:hidden;}
 .project-newsletter img{width:100%;display:block;}
-.project-duo{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start;}
+.project-duo{display:grid;grid-template-columns:1fr 1fr;column-gap:40px;align-items:start;}
 .project-duo .project-newsletter,
-.project-duo .slideshow.ratio-4-5{max-width:280px;margin:0 auto;}
-@media(max-width:780px){.project-duo{grid-template-columns:1fr;gap:32px;}}
+.project-duo .slideshow.ratio-4-5{max-width:none;margin:0;}
+.project-duo .duo-a{grid-column:1;}
+.project-duo .duo-b{grid-column:2;}
+.project-duo .duo-row-meta{grid-row:1;}
+.project-duo .duo-row-tools{grid-row:2;}
+.project-duo .duo-row-desc{grid-row:3;}
+.project-duo .duo-row-media{grid-row:4;}
+@media(max-width:780px){
+  .project-duo{grid-template-columns:1fr;gap:32px;}
+  .project-duo .duo-a,.project-duo .duo-b{grid-column:auto;}
+  .project-duo .duo-row-meta,.project-duo .duo-row-tools,.project-duo .duo-row-desc,.project-duo .duo-row-media{grid-row:auto;}
+}
 
 /* natural-ratio stacked images — no cropping, height follows the source image */
 .natural-img{width:100%;border-radius:var(--radius);display:block;}
