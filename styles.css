@@ -329,7 +329,7 @@ footer a:hover{color:var(--flare);}
 .case-meta+.project-meta{margin-top:32px;}
 
 /* 2b. Case overview / what-I-did / process+result — 3-part text block, same style throughout, reused across every project page */
-.case-text-standalone{max-width:600px;margin:0 auto;padding:40px 0;}
+.case-text-standalone{max-width:640px;margin:0;padding:40px 0;}
 .case-overview,.case-work,.case-result{margin:0;}
 .case-overview{padding:0 0 28px;border-bottom:1px solid rgba(37,35,36,.1);}
 .case-work{padding:28px 0;border-bottom:1px solid rgba(37,35,36,.1);}
