@@ -319,11 +319,14 @@ footer a:hover{color:var(--flare);}
 
 /* brand hero — gradient + wordmark instead of a screenshot, used when a client's own identity is the cover */
 
-/* 2. Client line */
-.project-meta{padding:18px 0;font-family:'JetBrains Mono',monospace;font-size:13px;text-transform:uppercase;letter-spacing:.03em;color:var(--ink-soft);}
+/* 2. Work-item title, tools tag and description — same pattern reused across every project page */
+.project-meta{padding:0;margin:0 0 6px;font-family:'Fraunces',serif;font-weight:600;font-size:21px;line-height:1.3;color:var(--ink);}
 .project-meta strong{color:var(--ink);font-weight:600;}
-.project-meta+.project-tools{margin-top:-14px;}
-.project-tools{padding-bottom:14px;font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--ink-soft);opacity:.65;}
+.project-tools{padding:0;margin:0 0 16px;font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--ink-soft);opacity:.65;}
+.project-desc{margin:0 0 24px;max-width:640px;font-size:17px;line-height:1.6;color:var(--ink-soft);}
+.project-block{margin-bottom:64px;}
+.project-block:last-child{margin-bottom:0;}
+.case-meta+.project-meta{margin-top:32px;}
 
 /* 2b. Case overview / what-I-did / process+result — 3-part text block, same style throughout, reused across every project page */
 .case-text-standalone{max-width:600px;margin:0 auto;padding:40px 0;}
