@@ -450,3 +450,14 @@ footer a:hover{color:var(--flare);}
 
 /* small caption under a piece — what it is + the design work in it */
 .img-caption{margin-top:10px;font-family:'JetBrains Mono',monospace;font-size:12px;line-height:1.5;color:var(--ink-soft);}
+
+/* description paragraph with a small corner image beside it (e.g. BBVA onboarding illustration) */
+.desc-with-corner{display:flex;gap:28px;align-items:flex-start;margin-bottom:24px;}
+.desc-with-corner .project-desc{flex:1;margin-bottom:0;}
+.desc-corner-img{flex:0 0 150px;margin:0;}
+.desc-corner-img img{width:100%;border-radius:var(--radius);display:block;}
+.desc-corner-img figcaption{margin-top:8px;font-family:'JetBrains Mono',monospace;font-size:11px;line-height:1.4;color:var(--ink-soft);opacity:.75;}
+@media(max-width:780px){
+  .desc-with-corner{flex-direction:column;}
+  .desc-corner-img{flex:none;width:140px;}
+}
